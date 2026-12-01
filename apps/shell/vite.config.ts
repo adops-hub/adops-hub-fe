@@ -32,6 +32,7 @@ export default defineConfig({
         react: { singleton: true },
         "react-dom": { singleton: true },
         "@adops/shared": { singleton: true },
+        "@tanstack/react-query": { singleton: true },
         "@mui/material": { singleton: true },
         "@emotion/react": { singleton: true },
         "@emotion/styled": { singleton: true },

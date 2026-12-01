@@ -10,5 +10,8 @@ export const useClientStore = create<ClientState>((set) => ({
   setClientId: (clientId) => set({ clientId }),
 }));
 
-export * from "./theme";
-export { AppProviders } from "./AppProviders";
+export * from "./theme/theme";
+export { AppProviders } from "./providers/AppProviders";
+
+export { api, setAccessToken, problemOf } from "./config/api";
+export type { Problem, FieldViolation } from "./config/api";
