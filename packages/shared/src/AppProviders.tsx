@@ -5,14 +5,14 @@ import {
   StyledEngineProvider,
   ThemeProvider,
 } from "@mui/material";
-import { muiTheme } from "./theme";
+import { adopsTheme } from "./theme";
 
 export function AppProviders({ children }: { children: ReactNode }) {
   return (
     <StyledEngineProvider enableCssLayer>
       <GlobalStyles styles="@layer theme, base, mui, components, utilities;" />
-      <ThemeProvider theme={muiTheme}>
-        <CssBaseline />
+      <ThemeProvider theme={adopsTheme} defaultMode="system">
+        <CssBaseline enableColorScheme />
         {children}
       </ThemeProvider>
     </StyledEngineProvider>

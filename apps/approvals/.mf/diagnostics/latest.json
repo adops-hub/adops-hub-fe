@@ -1,10 +1,10 @@
 {
   "latestErrorEvent": {
     "code": "TYPE-001",
-    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/Users/geraldoluiz/.nvm/versions/node/v24.12.0/bin/node /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/typescript/bin/tsc --project /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/.federation/tsconfig.5e675a7257e345a673b0209ab579bb34.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
+    "message": "Failed to generate type declaration. Execute the below cmd to reproduce and fix the error. #TYPE-001\nargs: {\"cmd\":\"/Users/geraldoluiz/.nvm/versions/node/v24.12.0/bin/node /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/typescript/bin/tsc --project /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/.federation/tsconfig.f12ad449ecc446dcfb1d05ced182574a.json\"}\nView the docs to see how to solve: https://module-federation.io/guide/troubleshooting/type#type-001",
     "args": {
-      "cmd": "/Users/geraldoluiz/.nvm/versions/node/v24.12.0/bin/node /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/typescript/bin/tsc --project /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/.federation/tsconfig.5e675a7257e345a673b0209ab579bb34.json"
+      "cmd": "/Users/geraldoluiz/.nvm/versions/node/v24.12.0/bin/node /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/typescript/bin/tsc --project /Users/geraldoluiz/Development/projects/fullstack/adops-hub/adops-hub-fe/apps/approvals/node_modules/.federation/tsconfig.f12ad449ecc446dcfb1d05ced182574a.json"
     },
-    "timestamp": 1796126086981
+    "timestamp": 1796140991762
   }
 }

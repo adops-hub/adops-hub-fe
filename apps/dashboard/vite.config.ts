@@ -10,6 +10,7 @@ export default defineConfig({
     react(),
     tailwindcss(),
     federation({
+      dev: { remoteHmr: "full-reload" },
       name: "dashboard",
       filename: "remoteEntry.js",
       exposes: { "./DashboardPage": "./src/DashboardPage.tsx" },

@@ -80,6 +80,7 @@ export default function App() {
             element={
               <RemotePage label="dashboard">
                 <DashboardPage />
+                <div>Test</div>
               </RemotePage>
             }
           />

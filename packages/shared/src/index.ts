@@ -10,5 +10,5 @@ export const useClientStore = create<ClientState>((set) => ({
   setClientId: (clientId) => set({ clientId }),
 }));
 
-export { muiTheme } from "./theme";
+export * from "./theme";
 export { AppProviders } from "./AppProviders";
