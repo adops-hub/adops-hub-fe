@@ -1,0 +1,8 @@
+{
+  "name": "adops-hub-fe",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ]
+}
