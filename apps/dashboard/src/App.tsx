@@ -1,9 +1,10 @@
+import { Box } from "@mui/material";
 import DashboardPage from "./DashboardPage";
 
 export default function App() {
   return (
-    <div className="min-h-screen bg-slate-50 p-8">
+    <Box sx={{ minHeight: "100vh", p: 4 }}>
       <DashboardPage />
-    </div>
+    </Box>
   );
 }

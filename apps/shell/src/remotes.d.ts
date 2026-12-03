@@ -1,9 +1,9 @@
 declare module "dashboard/DashboardPage" {
-  const DashboardPage: React.ComponentType;
+  const DashboardPage: import("react").ComponentType;
   export default DashboardPage;
 }
 
 declare module "approvals/ApprovalsPage" {
-  const ApprovalsPage: React.ComponentType;
+  const ApprovalsPage: import("react").ComponentType;
   export default ApprovalsPage;
 }

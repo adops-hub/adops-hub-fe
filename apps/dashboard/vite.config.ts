@@ -1,6 +1,5 @@
 import { defineConfig } from "vite";
 import react from "@vitejs/plugin-react";
-import tailwindcss from "@tailwindcss/vite";
 import { federation } from "@module-federation/vite";
 
 export default defineConfig({
@@ -8,7 +7,6 @@ export default defineConfig({
   build: { target: "chrome89" },
   plugins: [
     react(),
-    tailwindcss(),
     federation({
       dev: { remoteHmr: "full-reload" },
       name: "dashboard",

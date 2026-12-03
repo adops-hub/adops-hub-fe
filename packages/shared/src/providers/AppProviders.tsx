@@ -1,10 +1,5 @@
 import { useState, type ReactNode } from "react";
-import {
-  CssBaseline,
-  GlobalStyles,
-  StyledEngineProvider,
-  ThemeProvider,
-} from "@mui/material";
+import { CssBaseline, ThemeProvider } from "@mui/material";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { ReactQueryDevtools } from "@tanstack/react-query-devtools";
 
@@ -21,18 +16,15 @@ export function AppProviders({ children }: { children: ReactNode }) {
   );
 
   return (
-    <StyledEngineProvider enableCssLayer>
-      <GlobalStyles styles="@layer theme, base, mui, components, utilities;" />
-      <ThemeProvider theme={adopsTheme} defaultMode="system">
-        <CssBaseline enableColorScheme />
-        <QueryClientProvider client={client}>
-          {children}
-          <ReactQueryDevtools
-            initialIsOpen={false}
-            buttonPosition="bottom-left"
-          />
-        </QueryClientProvider>
-      </ThemeProvider>
-    </StyledEngineProvider>
+    <ThemeProvider theme={adopsTheme} defaultMode="system">
+      <CssBaseline enableColorScheme />
+      <QueryClientProvider client={client}>
+        {children}
+        <ReactQueryDevtools
+          initialIsOpen={false}
+          buttonPosition="bottom-right"
+        />
+      </QueryClientProvider>
+    </ThemeProvider>
   );
 }

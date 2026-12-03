@@ -1,8 +1,15 @@
-import "./index.css";
-
 import { useState } from "react";
 import { useClientStore } from "@adops/shared";
-import { Button } from "@mui/material";
+import {
+  Button,
+  Card,
+  CardContent,
+  List,
+  ListItem,
+  ListItemText,
+  Stack,
+  Typography,
+} from "@mui/material";
 
 export default function ApprovalsPage() {
   const [pause, setPause] = useState(false);
@@ -11,43 +18,56 @@ export default function ApprovalsPage() {
   const clientId = useClientStore((s) => s.clientId);
 
   return (
-    <section className="rounded-xl bg-amber-100 p-6">
-      <h2 className="text-lg font-semibold text-brand-600">Contador</h2>
-      <p className="text-sm">Pause</p>
-      <button
-        onClick={() => setPause(!pause)}
-        className="rounded bg-slate-200 px-2 py-1 text-sm"
-      >
-        {pause ? "Retomar" : "Pausar"}
-      </button>
-      <p className="mt-2 text-sm">Contador: {count}</p>
-      <button
-        onClick={() => setCount(count + 1)}
-        disabled={pause}
-        className="mt-2 rounded bg-slate-200 px-2 py-1 text-sm disabled:opacity-50"
-      >
-        Incrementar contador
-      </button>
+    <Stack spacing={3}>
+      <Card>
+        <CardContent>
+          <Typography variant="h5" component="h2" gutterBottom>
+            Contador
+          </Typography>
+          <Typography variant="body2" sx={{ mb: 1 }}>
+            Contador: {count}
+          </Typography>
+          <Stack direction="row" spacing={1}>
+            <Button variant="outlined" onClick={() => setPause(!pause)}>
+              {pause ? "Retomar" : "Pausar"}
+            </Button>
+            <Button
+              variant="contained"
+              disabled={pause}
+              onClick={() => setCount(count + 1)}
+            >
+              Incrementar contador
+            </Button>
+          </Stack>
+        </CardContent>
+      </Card>
 
-      <section className="mt-6 rounded-xl bg-slate-100 p-6">
-        <h2 className="text-lg font-semibold">Aprovações</h2>
-        <p className="text-sm">Lista de aprovações</p>
-        <ul className="mt-2 list-disc pl-5 text-sm">
-          {approvals.map((approval, index) => (
-            <li key={index}>{approval}</li>
-          ))}
-        </ul>
-        <Button
-          variant="outlined"
-          className="mt-2 rounded-full"
-          onClick={() =>
-            setApprovals((prev) => [...prev, `Aprovação ${prev.length + 1}`])
-          }
-        >
-          Adicionar aprovação
-        </Button>
-      </section>
-      <p className="text-sm">Cliente: {clientId ?? "nenhum"}</p>
-    </section>
+      <Card>
+        <CardContent>
+          <Typography variant="h5" component="h2" gutterBottom>
+            Aprovações
+          </Typography>
+          <List dense>
+            {approvals.map((approval, index) => (
+              <ListItem key={index}>
+                <ListItemText primary={approval} />
+              </ListItem>
+            ))}
+          </List>
+          <Button
+            variant="outlined"
+            onClick={() =>
+              setApprovals((prev) => [...prev, `Aprovação ${prev.length + 1}`])
+            }
+          >
+            Adicionar aprovação
+          </Button>
+        </CardContent>
+      </Card>
+
+      <Typography variant="body2" color="text.secondary">
+        Cliente: {clientId ?? "nenhum"}
+      </Typography>
+    </Stack>
   );
 }
