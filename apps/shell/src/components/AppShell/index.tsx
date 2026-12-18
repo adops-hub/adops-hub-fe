@@ -23,6 +23,7 @@ import { NavLink, Outlet } from "react-router";
 import { NAV_GROUPS } from "./nav";
 import ThemeSelect from "../ThemeSelect";
 import GlobalSearch from "../GlobalSearch";
+import UserMenu from "../UserMenu";
 
 const WIDTH = 240;
 const WIDTH_COLLAPSED = 72;
@@ -100,30 +101,7 @@ export default function AppShell() {
                 </Badge>
               </IconButton>
             </Tooltip>
-            <Box sx={{ display: "flex", alignItems: "center", gap: 1 }}>
-              <Avatar
-                variant="rounded"
-                sx={{
-                  width: 32,
-                  height: 32,
-                  fontSize: 13,
-                  bgcolor: "primary.light",
-                  color: "primary.contrastText",
-                }}
-              >
-                AS
-              </Avatar>
-              <Box
-                sx={{ display: { xs: "none", md: "block" }, lineHeight: 1.2 }}
-              >
-                <Typography variant="body2" sx={{ fontWeight: 500 }}>
-                  Ana Souza
-                </Typography>
-                <Typography variant="caption" color="text.secondary">
-                  Administradora
-                </Typography>
-              </Box>
-            </Box>
+            <UserMenu />
           </Box>
         </Toolbar>
       </AppBar>

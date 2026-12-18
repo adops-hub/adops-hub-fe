@@ -13,5 +13,8 @@ export const useClientStore = create<ClientState>((set) => ({
 export * from "./theme/theme";
 export { AppProviders } from "./providers/AppProviders";
 
-export { api, setAccessToken, problemOf } from "./config/api";
+export { api, problemOf, statusOf } from "./config/api";
 export type { Problem, FieldViolation } from "./config/api";
+
+export { useAuthStore } from "./auth/store";
+export type { CurrentUser, Role, SessionEndReason } from "./auth/types";
